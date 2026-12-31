@@ -224,11 +224,16 @@ section{padding-block:clamp(2.6rem,6vw,4.6rem)}
 }
 
 /* ===== 運行種別・モデルのカード ===== */
-.type-card{
-　display: flex;
-　gap: 20px;
-  background:var(--panel);border:1px solid var(--border);border-left:4px solid var(--accent);
-  border-radius:var(--radius-m);padding:1.5rem 1.6rem;margin-bottom:1.1rem;
+.type-card {
+  display: flex;          /* 全角スペースを半角に修正 */
+  align-items: center;    /* 上下中央揃え（上揃えなら flex-start） */
+  gap: 20px;              /* 全角スペースを半角に修正 */
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-m);
+  padding: 1.5rem 1.6rem;
+  margin-bottom: 1.1rem;
 }
 .type-card__head{display:flex;align-items:center;gap:.7rem;margin-bottom:.6rem;flex-wrap:wrap}
 .type-card__dot{width:12px;height:12px;border-radius:50%;background:var(--accent);flex:none}
