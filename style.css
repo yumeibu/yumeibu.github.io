@@ -242,7 +242,7 @@ section{padding-block:clamp(2.6rem,6vw,4.6rem)}
 .type-card__meta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.9rem;font-size:.82rem;color:var(--ink-muted)}
 .type-card__actions{margin-top:1.1rem;display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
 .train {
-   max-width: 50%;
+   max-width: 25%;
    height: auto;
 }
 
